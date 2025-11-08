@@ -1,0 +1,6 @@
+1|Narendra Modi|8
+2|Rahul Gandhi|5
+3|Arvind Kejriwal|3
+4|Mamata Banerjee|0
+5|Akhilesh Yadav|2
+6|mamatha baiju|0
